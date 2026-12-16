@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local environment and secrets
+.env
+.env.*
+venv/
+.venv/
+
+# JavaScript dependencies and logs
+node_modules/
+npm-debug.log*
